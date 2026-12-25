@@ -11,7 +11,7 @@
 <img src="https://github.com/user-attachments/assets/5c426d38-7423-4be2-87d5-db12d22f3042" align="left" width="250">
 
 <p align="center">
-  <a href="https://example.com](https://cluelesstheclown.carrd.co/)">ᴄʟɪᴄᴋ ʜᴇʀᴇ!</a>
+  <a href="https://cluelesstheclown.carrd.co/">ᴄʟɪᴄᴋ ʜᴇʀᴇ!</a>
 </p>
 
 <p align="center">ʟᴏᴠᴇ ᴀʟᴏᴛ ᴏғ ᴍʏ ғʀɪᴇɴᴅs ᴀɴᴅ ᴇɴᴊᴏʏ ᴘʟᴀʏɪɴɢ ᴠɪᴅᴇᴏ ɢᴀᴍᴇs!</p>
