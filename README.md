@@ -1,6 +1,6 @@
-<div align="center">
+<p align="center"
 
-$\color{pink}{\text{Your Text Here}}$
+
 
 </div>
 
