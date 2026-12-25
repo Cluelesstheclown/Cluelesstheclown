@@ -1,3 +1,5 @@
-Clueless's Github Profile!
-She/Her
-<img width="1199" height="399" alt="259c9f963c01deee01f5f7be9af4356e" src="https://github.com/user-attachments/assets/a6232b77-b4f9-436a-9ace-3479781bee29" />
+ℂ𝕝𝕦𝕖𝕝𝕖𝕤𝕤'𝕤 ℙ𝕣𝕠𝕗𝕚𝕝𝕖
+
+𝕊𝕙𝕖/ℍ𝕖𝕣 𝕠𝕣 𝕋𝕙𝕖𝕪/𝕋𝕙𝕖𝕞
+
+<img width="800" height="250" alt="b6bd2ab697d10a08988ece5929b4c5bf" src="https://github.com/user-attachments/assets/35c5c0dc-03a9-4cd3-abcd-80086c3a145a" />
